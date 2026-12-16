@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.skyclash.game'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.skyclash.game'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '0.1 prototype'
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
